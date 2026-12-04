@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "org2-quantitative-organism-2026-11-29",
+  "seal": "OMEGA-000000936",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T14:39:08Z",
+  "sealed_merkle_root": "734e7a044bcdf05bb1ad1e7594627f52fa8e7f23ed4a455412ebeb5c173337bd",
+  "root_matches": true,
+  "study_verdict": "CROSS_DOMAIN_CYCLE_VERIFIED"
+ }
+]
